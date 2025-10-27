@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+        .main{
+            width: 400px;
+            height: 500px;
+            border: 1px solid;
+            margin-left: 350px;
+            margin-top: 150px;
+            background-color: aqua;
+            box-shadow: 10px 10px 10px 10px;
+        }
+        h1{
+            text-align: center;
+        }
+        .main2{
+            width:100px;
+            height: 300px;
+            border: 1px solid;
+            margin-left: 200px;
+            position: relative;
+            margin-top: -240px;
+            border-radius: 30%;
+            background-color: black;
+        }
+        #main3{
+            border: 1px solid;
+            width: 60px;
+            height: 60px;
+            margin-top: 30px;
+            border-radius: 50%;
+            margin-left: 20px;
+            background-color: darkgray;
+        }
+        #main4{
+            border: 1px solid;
+            width: 60px;
+            height: 60px;
+            margin-top: 90px;
+            border-radius: 50%;
+            margin-left: 1px;
+              background-color: darkgray;
+        }
+         #main5{
+            border: 1px solid;
+            width: 60px;
+            height: 60px;
+            margin-top: 90px;
+            border-radius: 50%;
+            margin-left: 1px;
+              background-color: darkgray;
+        }
+       
+    </style>
+</head>
+<body>
+<div class="main">
+<h1>
+    Traffic Light
+</h1>
+
+<button onclick="stop()" style="width: 80px; height: 50px; margin-left: 50px;  margin-top: 40px; border-radius: 15%; background-color: crimson; color: white;">Stop</button><br>
+<button onclick="ready()" style="width: 80px; height: 50px; margin-left: 50px; margin-top: 40px; border-radius: 15%; background-color:orange; color: white;">Reday</button><br>
+<button  onclick="go()" style="width: 80px; height: 50px; margin-left: 50px; margin-top: 40px; border-radius: 15%; background-color:green; color: white;">Go</button>
+
+<div class="main2">
+  <div id="main3">
+<div id="main4">
+    <div id="main5">
+
+    </div>
+
+</div>
+  </div>  
+</div>
+</div> 
+<script>
+    function stop(){
+    document.getElementById('main3').style.backgroundColor="red";
+    document.getElementById('main4').style.backgroundColor="gray";
+    document.getElementById('main5').style.backgroundColor="gray";
+}
+ function ready(){
+    document.getElementById('main3').style.backgroundColor="gray"; 
+    document.getElementById('main4').style.backgroundColor="orange";
+    document.getElementById('main5').style.backgroundColor="gray";
+ }
+  function go(){
+    document.getElementById('main3').style.backgroundColor="gray"; 
+    document.getElementById('main4').style.backgroundColor="gray";
+    document.getElementById('main5').style.backgroundColor="green";
+ }
+</script>    
+</body>
+</html>
